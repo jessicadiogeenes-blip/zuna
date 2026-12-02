@@ -642,6 +642,28 @@ a:hover {
         transform: scaleY(1);
     }
 
+   /* SUBTÍTULO DAS MATÉRIAS */
+
+.materia-completa .subtitulo {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 35px;
+    color: var(--texto);
+}
+
+.materia-completa h2 {
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+.materia-completa p {
+    line-height: 1.9;
+}
+
+.materia-completa a:hover {
+    color: var(--laranja);
+}
+
     100% {
         transform: scaleY(1);
     }
