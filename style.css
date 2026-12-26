@@ -668,3 +668,162 @@ a:hover {
         transform: scaleY(1);
     }
 }
+
+
+/* ==========================
+   A VOZ É SUA — COMUNIDADE
+========================== */
+
+#voz {
+    background-color: var(--rosa);
+    padding: 45px;
+    border: 3px solid var(--texto);
+    border-radius: 25px;
+    margin: 55px 0;
+    box-shadow: 8px 8px 0 var(--texto);
+}
+
+.subtitulo-voz {
+    display: inline-block;
+    background-color: var(--amarelo);
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#voz > h2 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin: 15px 0 0;
+    line-height: 1.1;
+}
+
+#voz > h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+#voz > p {
+    max-width: 700px;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.formulario-voz {
+    background-color: var(--creme);
+    padding: 30px;
+    border: 3px solid var(--texto);
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+.formulario-voz h3,
+.contato-email h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.formulario-voz p,
+.contato-email p {
+    margin-bottom: 20px;
+}
+
+.formulario-voz form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-voz label {
+    font-weight: bold;
+}
+
+.formulario-voz input:not([type="checkbox"]),
+.formulario-voz select,
+.formulario-voz textarea {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid var(--texto);
+    border-radius: 12px;
+    background-color: white;
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.formulario-voz textarea {
+    resize: vertical;
+}
+
+.formulario-voz input:focus,
+.formulario-voz select:focus,
+.formulario-voz textarea:focus {
+    outline: 3px solid var(--amarelo);
+}
+
+.autorizacao {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: normal !important;
+}
+
+.autorizacao input {
+    margin-top: 5px;
+}
+
+.botao-enviar {
+    background-color: var(--verde);
+    color: var(--texto);
+    padding: 14px 25px;
+    border: 2px solid var(--texto);
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-enviar:hover {
+    background-color: var(--amarelo);
+    transform: translateY(-3px);
+}
+
+.contato-email {
+    background-color: var(--laranja);
+    padding: 30px;
+    border: 3px solid var(--texto);
+    border-radius: 20px;
+    margin-top: 25px;
+}
+
+.frase-final {
+    text-align: center;
+    font-size: 20px !important;
+    font-weight: bold;
+    margin: 35px auto 0;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    #voz {
+        padding: 25px 18px;
+    }
+
+    .formulario-voz,
+    .contato-email {
+        padding: 20px;
+    }
+
+    #voz > h2 {
+        font-size: 42px;
+    }
+
+}
+
