@@ -618,7 +618,9 @@ a:hover {
     object-fit: contain;
 }
 
-/* INTERAÇÃO DOS MASCOTES */
+/* ==========================
+   INTERAÇÃO DOS MASCOTES
+========================== */
 
 .mascote img {
     transition: transform 0.3s ease;
@@ -630,19 +632,18 @@ a:hover {
 }
 
 @keyframes piscar {
-    0% {
+    0%, 100% {
         transform: scaleY(1);
     }
-
     40% {
         transform: scaleY(0.08);
     }
-
     70% {
         transform: scaleY(1);
     }
+}
 
-   /* SUBTÍTULO DAS MATÉRIAS */
+/* SUBTÍTULO DAS MATÉRIAS */
 
 .materia-completa .subtitulo {
     font-size: 20px;
@@ -664,72 +665,71 @@ a:hover {
     color: var(--laranja);
 }
 
-    100% {
-        transform: scaleY(1);
-    }
-}
-
-
 /* ==========================
-   A VOZ É SUA — COMUNIDADE
+   A VOZ É SUA — ZUNA
 ========================== */
 
 #voz {
-    background-color: var(--rosa);
-    padding: 45px;
+    background: var(--rosa);
+    padding: 50px 45px;
     border: 3px solid var(--texto);
-    border-radius: 25px;
-    margin: 55px 0;
-    box-shadow: 8px 8px 0 var(--texto);
+    border-radius: 28px;
+    margin: 60px 0;
+    box-shadow: 9px 9px 0 var(--texto);
 }
 
 .subtitulo-voz {
     display: inline-block;
-    background-color: var(--amarelo);
-    padding: 6px 15px;
-    border-radius: 20px;
-    font-size: 13px;
+    background: var(--amarelo);
+    padding: 7px 16px;
+    border: 2px solid var(--texto);
+    border-radius: 30px;
+    font-size: 12px;
     font-weight: bold;
     letter-spacing: 2px;
 }
 
 #voz > h2 {
-    font-size: clamp(38px, 6vw, 65px);
+    font-size: clamp(42px, 7vw, 72px);
+    line-height: 1;
+    margin: 22px 0 15px;
     font-weight: 900;
-    letter-spacing: -2px;
-    margin: 15px 0 0;
-    line-height: 1.1;
+    letter-spacing: -3px;
 }
 
 #voz > h3 {
-    font-size: 22px;
-    margin: 12px 0;
+    font-size: 23px;
+    margin-bottom: 8px;
 }
 
 #voz > p {
-    max-width: 700px;
     font-size: 17px;
+    max-width: 750px;
     margin-bottom: 25px;
 }
 
+/* CARTÃO DO FORMULÁRIO */
+
 .formulario-voz {
-    background-color: var(--creme);
-    padding: 30px;
+    background: var(--creme);
+    padding: 35px;
     border: 3px solid var(--texto);
-    border-radius: 20px;
+    border-radius: 22px;
     margin-top: 30px;
 }
 
 .formulario-voz h3,
 .contato-email h3 {
     font-size: 25px;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
 .formulario-voz p,
 .contato-email p {
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
+
+/* CAMPOS */
 
 .formulario-voz form {
     display: flex;
@@ -738,23 +738,26 @@ a:hover {
 }
 
 .formulario-voz label {
+    font-size: 14px;
     font-weight: bold;
+    margin-top: 8px;
 }
 
 .formulario-voz input:not([type="checkbox"]),
 .formulario-voz select,
 .formulario-voz textarea {
     width: 100%;
-    padding: 13px;
+    padding: 14px 16px;
+    background: white;
     border: 2px solid var(--texto);
     border-radius: 12px;
-    background-color: white;
-    color: var(--texto);
     font-family: Arial, sans-serif;
     font-size: 15px;
+    color: var(--texto);
 }
 
 .formulario-voz textarea {
+    min-height: 150px;
     resize: vertical;
 }
 
@@ -764,65 +767,86 @@ a:hover {
     outline: 3px solid var(--amarelo);
 }
 
+/* AUTORIZAÇÃO */
+
 .autorizacao {
     display: flex;
     align-items: flex-start;
     gap: 10px;
-    font-size: 13px;
+    font-size: 13px !important;
     font-weight: normal !important;
+    line-height: 1.5;
 }
 
 .autorizacao input {
-    margin-top: 5px;
+    margin-top: 4px;
 }
 
+/* BOTÃO ENVIAR */
+
 .botao-enviar {
-    background-color: var(--verde);
+    background: var(--verde);
     color: var(--texto);
-    padding: 14px 25px;
     border: 2px solid var(--texto);
-    border-radius: 25px;
+    border-radius: 30px;
+    padding: 15px 25px;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
+    margin-top: 12px;
 }
 
 .botao-enviar:hover {
-    background-color: var(--amarelo);
+    background: var(--amarelo);
     transform: translateY(-3px);
 }
 
+/* CONTATO POR EMAIL */
+
 .contato-email {
-    background-color: var(--laranja);
+    background: var(--amarelo);
     padding: 30px;
     border: 3px solid var(--texto);
-    border-radius: 20px;
+    border-radius: 22px;
     margin-top: 25px;
 }
 
-.frase-final {
-    text-align: center;
-    font-size: 20px !important;
-    font-weight: bold;
-    margin: 35px auto 0;
+.contato-email .botao-contato {
+    background: var(--texto);
+    color: var(--creme);
 }
 
-/* RESPONSIVIDADE */
+.contato-email .botao-contato:hover {
+    background: var(--verde);
+    color: var(--texto);
+}
+
+/* FRASE FINAL */
+
+#voz .frase-final {
+    text-align: center;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 35px 0 0;
+}
+
+/* CELULAR */
 
 @media (max-width: 600px) {
 
     #voz {
-        padding: 25px 18px;
+        padding: 28px 18px;
+        box-shadow: 5px 5px 0 var(--texto);
+    }
+
+    #voz > h2 {
+        font-size: 43px;
     }
 
     .formulario-voz,
     .contato-email {
-        padding: 20px;
-    }
-
-    #voz > h2 {
-        font-size: 42px;
+        padding: 22px 17px;
     }
 
 }
